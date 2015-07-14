@@ -1,0 +1,1 @@
+1) A los objetos que van a recolectar la informacion darles nombre
