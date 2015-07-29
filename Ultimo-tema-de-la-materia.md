@@ -3,6 +3,7 @@ Threads (concurrencia)
 Ciclo de vida de un Thread
 
 1) creado -> 2) inicializado -> 3) ejecución -> 4) pausa -> 2)(Regresa)
+
                                              -> 5) muerte
 
 Existen en java 3 formas de crear threads
