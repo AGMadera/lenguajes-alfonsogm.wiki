@@ -6,6 +6,9 @@ Ciclo de vida de un Thread
                                              -> 5) muerte
 
 Existen en java 3 formas de crear threads
+
 1. Heredando la clase thread
+
 2. Implementando la interfaz Runnable
+
 3. Con una clase interna anonima 
