@@ -14,4 +14,4 @@ Existen en java 3 formas de crear threads
 
 3. Con una clase interna anonima 
 
-Threads como clases anónimas son muy versatiles y se conocen como "Background Thread", aquellas creados con clases internas aónimas.
+Threads como clases anónimas son muy versatiles y se conocen como "Background Thread", aquellas creados con clases internas anónimas.
